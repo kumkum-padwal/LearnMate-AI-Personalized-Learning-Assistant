@@ -9,7 +9,9 @@ SDG 4: Quality Education
 5. Open the local URL shown in the terminal (normally http://127.0.0.1:5000).
 
 ## How it works
-A student submits a study-related question. The Python backend compares it with stored FAQ questions using TF-IDF and cosine similarity, then returns the closest matching answer. This is an NLP-based FAQ retrieval prototype, not a generative AI chatbot.
+## How it works
+
+A student submits a study-related question through the LearnMate web interface. The Python backend loads stored FAQs from a JSON file and compares the submitted question with available FAQ questions using Python's `difflib.SequenceMatcher`. It identifies the closest matching question and displays its stored answer. This is an FAQ-based question-matching prototype, not a generative AI chatbot.
 
 ## Before submission
 - Run the app and test at least two questions.
