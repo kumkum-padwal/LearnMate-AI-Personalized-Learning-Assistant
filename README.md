@@ -9,7 +9,7 @@ SDG 4: Quality Education
 5. Open the local URL shown in the terminal (normally http://127.0.0.1:5000).
 
 ## How it works
-## How it works
+
 
 A student submits a study-related question through the LearnMate web interface. The Python backend loads stored FAQs from a JSON file and compares the submitted question with available FAQ questions using Python's `difflib.SequenceMatcher`. It identifies the closest matching question and displays its stored answer. This is an FAQ-based question-matching prototype, not a generative AI chatbot.
 
